@@ -20,7 +20,7 @@ def set_background(image_path):
     """
     st.markdown(css, unsafe_allow_html=True)
 
-set_background(r"/home/sachin/Downloads/Geming_genrated_photo/g.png")
+set_background(r"/home/sachin/Downloads/Gen/g.png")
 
 @st.cache_resource
 def load_bert_model():
